@@ -1,0 +1,10 @@
+{
+    "name": "Rosaline Token Asset 1",
+    "description": "This is a type 1 Rosaline Asset ",
+    "image": "https://example.com/token-image.png",
+    "attributes": [
+      {
+        "hash": "0x70910c53f648c32cb6a2c3d7f8407049a317f86d4c15e0ea7f0dfee2ad3f74b3"
+      }
+    ]
+  }
